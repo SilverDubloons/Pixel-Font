@@ -1,0 +1,24 @@
+AaBbCcDdEe
+FfGgHhIiJj
+KkLlMmNnOo
+PpQqRrSsTt
+UuVvWwXxYy
+Zz12345678
+90!@#$%^&*
+()-_+=[]{}
+\|;:'".<>/
+?,é~` ñÑ…
+
+https://yal.cc/tools/pixel-font/
+
+Tile width / height 9
+Baseline 7
+Em Size 1024
+Line Gap 0
+Ascent 768
+Descent -256
+Pixel Size 128
+
+SilverDubloonsPixelFont
+Silver Dubloons
+An amalgamation of several pixel fonts I like
